@@ -1,0 +1,46 @@
+{
+ "def": {
+  "ps": 0,
+  "on": false,
+  "bri": 128
+ },
+ "hw": {
+  "led": {
+   "fps": 50,
+   "ins": [
+    {
+     "start": 0,
+     "len": 1,
+     "pin": [
+      16
+     ],
+     "order": 1,
+     "rev": false,
+     "skip": 0,
+     "type": 40,
+     "ref": false,
+     "rgbwm": 0,
+     "freq": 0,
+     "maxpwr": 1200,
+     "ledma": 55
+    },
+    {
+     "start": 1,
+     "len": 1,
+     "pin": [
+      4
+     ],
+     "order": 1,
+     "rev": false,
+     "skip": 0,
+     "type": 40,
+     "ref": false,
+     "rgbwm": 0,
+     "freq": 0,
+     "maxpwr": 1200,
+     "ledma": 55
+    }
+   ]
+  }
+ }
+}
